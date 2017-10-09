@@ -9,6 +9,7 @@ Mon nom d'utilisateur : MarionMIASHS
 3. page **US : En tant qu'utilisateur, je souhaite partager mon humeur.**
 4. créer une page d'historique des humeurs **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
 5. cette page est forcément publique i.e. on part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
+6. sur le côté droit de la page utilisateur apparaît la liste active de tous les utilisateurs
 
 
 **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
@@ -31,5 +32,5 @@ Le première étape est de tester notamment avec des boutons radio puis il faudr
 
 **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
 1. à la connexion d'un utilisateur celui-ci peut consulter l'historique de ses humeurs sous forme de moyenne (my content, my indécis, my triste)
-2. un utilisateur peut afficher l'historique des humeurs d'un autre utilisateur en recherchant par l'id (sous forme de my aussi)
-3. un utilisateur peut afficher l'historique des humeurs de plusieurs utilisateurs en recherchant plusieurs id (sous forme de my aussi)
+2. un utilisateur peut afficher l'historique des humeurs d'un autre utilisateur en cliquant sur un utilisateur (menu de droite, sous forme de my aussi)
+3. un utilisateur peut afficher l'historique des humeurs de plusieurs utilisateurs en cliquant sur le bouton "ajouter un utilisateur" (menu de droite, sous forme de my aussi)
