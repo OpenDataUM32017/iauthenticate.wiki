@@ -14,3 +14,5 @@ Les 3 niveaux d'humeur sont :
 1. joyeux :-)
 2. ni joyeux ni triste/indécis
 3. triste :-(
+
+Le première étape est de tester notamment avec des boutons radio puis il faudra remplacer les boutons radio par des images d'emoji.
