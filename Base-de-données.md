@@ -1,8 +1,8 @@
-# Description de la base de données : 
+#Description de la base de données : 
 
-## Tables : 
+##Tables : 
 
-> USERS
-> HUMEURS
-> HISTORIQUE
+* USERS
+* HUMEURS
+* HISTORIQUE
 
