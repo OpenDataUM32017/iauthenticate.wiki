@@ -2,6 +2,13 @@ Marion Kissous
 
 Mon nom d'utilisateur : MarionMIASHS
 
+**US : En tant que développeur, je veux créer une page de profil type pour tous les utilisateurs.**
+
+1. créer une page de login avec id et mot de passe
+2. créer une page d'historique des humeurs
+3. cette page est forcément publique i.e. on part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
+
+
 **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
 
 1. on se log via un id et un mot de passe
@@ -16,8 +23,6 @@ Les 3 niveaux d'humeur sont :
 3. triste :-(
 
 Le première étape est de tester notamment avec des boutons radio puis il faudra remplacer les boutons radio par des images d'emoji.
-
-On part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
 
 **US : En tant qu'utilisateur, je souhaite partager mon humeur.**
 
