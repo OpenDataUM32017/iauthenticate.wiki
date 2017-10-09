@@ -6,7 +6,7 @@ Mon nom d'utilisateur : MarionMIASHS
 
 1. créer une page de login avec id et mot de passe
 2. page **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
-3. créer une page d'historique des humeurs
+3. créer une page d'historique des humeurs **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
 4. cette page est forcément publique i.e. on part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
 
 
@@ -28,3 +28,8 @@ Le première étape est de tester notamment avec des boutons radio puis il faudr
 **US : En tant qu'utilisateur, je souhaite partager mon humeur.**
 
 1. une fois son humeur validée (cf **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**) cette humeur est publique
+
+**US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
+1. à la connexion d'un utilisateur celui-ci peut consulter l'historique de ses humeurs sous forme de moyenne (my content, my indécis, my triste)
+2. un utilisateur peut afficher l'historique des humeurs d'un autre utilisateur en recherchant par l'id (sous forme de my aussi)
+3. un utilisateur peut afficher l'historique des humeurs de plusieurs utilisateurs en recherchant plusieurs id (sous forme de my aussi)
