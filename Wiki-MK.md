@@ -2,7 +2,7 @@ Marion Kissous
 
 Mon nom d'utilisateur : MarionMIASHS
 
-US : En tant qu'utilisateur, je souhaite émettre mon humeur.
+**US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
 
 1. on se log via un id et un mot de passe
 2. on propose de saisir son humeur : "Quelle est ton humeur à cet instant ?"
@@ -11,6 +11,6 @@ US : En tant qu'utilisateur, je souhaite émettre mon humeur.
 5. il valide avec un bouton "valider mon humeur"
 
 Les 3 niveaux d'humeur sont :
-1. joie :-)
+1. joyeux :-)
 2. ni joyeux ni triste/indécis
 3. triste :-(
