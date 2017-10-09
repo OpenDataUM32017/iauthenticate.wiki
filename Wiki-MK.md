@@ -6,8 +6,9 @@ Mon nom d'utilisateur : MarionMIASHS
 
 1. on est déjà logué via notre localhost soit avec facebook, soit avec google, soit avec twitter, soit en connexion locale
 2. page **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
-3. créer une page d'historique des humeurs **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
-4. cette page est forcément publique i.e. on part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
+3. page **US : En tant qu'utilisateur, je souhaite partager mon humeur.**
+4. créer une page d'historique des humeurs **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
+5. cette page est forcément publique i.e. on part du principe que le profil est public pour tous les utilisateurs. Donc tout le monde voit les contenus de tout le monde.
 
 
 **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**
