@@ -22,3 +22,5 @@ Avec Marion, on a fait l'US : En tant qu'user je veux pouvoir emettre une émoti
 4 Apres construction du tuple "humeur" à insérer, faire la manip : humeur.save()
 
 /!\ POur plus d'infos, n'hésitez pas à me demander ou à regarder mon code
+
+Je m'attaque maintenant à l'affichage des anciennes émotions de mon profil.
