@@ -1,5 +1,7 @@
 Wiki : Kevin - BARBOU DES COURIERES, "IRedOx".
 
+Obtenir les coordonnées GPS : 
+
     var options = {
     enableHighAccuracy: true,
     timeout: 5000,
