@@ -1,5 +1,9 @@
 # Wiki : Kevin - BARBOU DES COURIERES, "IRedOx".
 
+Travail 09/10/2017 : 
+
+* Trouver des solutions pour récupérer les coordonnées GPS de l'utilisateur.
+
 Obtenir les coordonnées GPS : 
 
     var options = {
@@ -22,3 +26,5 @@ Obtenir les coordonnées GPS :
     };
 
     navigator.geolocation.getCurrentPosition(success, error, options);
+
+* API Google Maps pour transformer les coordonnées GPS en ville.
