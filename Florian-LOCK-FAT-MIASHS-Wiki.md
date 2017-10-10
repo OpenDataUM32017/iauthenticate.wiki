@@ -3,13 +3,13 @@ Salut moi cest lockfatf
 Voici mon journal de bord :
 
 
-09/10 J'ai proposé les users stories suivantes : 
+# 09/10 J'ai proposé les users stories suivantes : 
  - En tant qu'user je veux une joli interface
  - .. je veux voir mes 3 derniers tweets
 
 Je vais en discuter avec Kevin, Marion et Fred
 
-Avec Marion, on a fait l'US : En tant qu'user je veux pouvoir emettre une émotion.
+# Avec Marion, on a fait l'US : En tant qu'user je veux pouvoir emettre une émotion.
 
 # Tuto pour MongoDb, exemple creer un table d'humeurs
 
@@ -24,3 +24,6 @@ Avec Marion, on a fait l'US : En tant qu'user je veux pouvoir emettre une émoti
 /!\ POur plus d'infos, n'hésitez pas à me demander ou à regarder mon code
 
 Je m'attaque maintenant à l'affichage des anciennes émotions de mon profil.
+
+# 10/10 
+J'ai fait les US d'historiques d'humeur(pour le dev et l'user)
