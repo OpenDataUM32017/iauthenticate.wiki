@@ -14,3 +14,6 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 
 ## fichier route.js
 *modification du fichier route.js pour insérer les données dans la base de données
+
+## fichier humeur.js
+*modification du fichier humeur.js
