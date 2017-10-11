@@ -27,3 +27,7 @@ Je m'attaque maintenant à l'affichage des anciennes émotions de mon profil.
 
 # 10/10 
 J'ai fait les US d'historiques d'humeur(pour le dev et l'user)
+
+
+#11/10
+J'ai fait l'US des historiques de toutes les humeurs de tout le monde pour le dev
