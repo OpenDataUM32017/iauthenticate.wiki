@@ -24,3 +24,7 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 ## documentation API pour description de la météo :
 
 https://openweathermap.org/weather-conditions
+
+
+##Récupération de l'historique d'humeur
+
