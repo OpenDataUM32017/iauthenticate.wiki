@@ -18,5 +18,9 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 ## fichier humeur.js
 *modification du fichier humeur.js(ajout des parametres dans la bd)
 
+*ajout des icônes qui décrit le temps
 
-## on 
+
+## documentation API pour description de la météo :
+
+https://openweathermap.org/weather-conditions
