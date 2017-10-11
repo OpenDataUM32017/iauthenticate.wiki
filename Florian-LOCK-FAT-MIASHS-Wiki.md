@@ -31,3 +31,4 @@ J'ai fait les US d'historiques d'humeur(pour le dev et l'user)
 
 #11/10
 J'ai fait l'US des historiques de toutes les humeurs de tout le monde pour le dev
+Travail avec Habib sur l'intégration des humeurs sur une map et sur la concurrence de format de données
