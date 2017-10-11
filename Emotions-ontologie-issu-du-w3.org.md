@@ -1,4 +1,4 @@
-Dans notre cas, nous travaillons sur une humeur, échelle unique qui en première approche, cela correspondrait au "bonheur". On peut renseigner dans la "value" correspondant à cette humeur.
+Dans notre cas, nous travaillons sur une humeur, échelle unique qui en première approche, cela correspondrait au "bonheur". On peut renseigner dans la "value" correspondant à cette humeur. https://www.w3.org/TR/emotionml/#s4.4
 
 
 <emotionml version="1.0" xmlns="http://www.w3.org/2009/10/emotionml">
