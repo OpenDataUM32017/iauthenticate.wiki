@@ -29,6 +29,8 @@ Le première étape est de tester notamment avec des boutons radio puis il faudr
 **US : En tant qu'utilisateur, je souhaite partager mon humeur.**
 
 1. une fois son humeur validée (cf **US : En tant qu'utilisateur, je souhaite émettre mon humeur.**) cette humeur est publique et donc visible sur la page de chaque utilisateur
+2. création d'une page "public" pour consulter les humeurs de chaque utilisateur
+3. si l'équipe préfère l'afficher sur la page de log il suffira juste de déplacer cette page/le code au bon endroit.
 
 **US : En tant que développeur, je souhaite conserver un historique de l'humeur des utilisateurs.**
 1. à la connexion d'un utilisateur celui-ci peut consulter l'historique de ses humeurs sous forme de moyenne (my content, my indécis, my triste)
