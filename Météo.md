@@ -11,3 +11,6 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 *création de la requête fetch et récupération de la longitude et latitude dans l'URL 
 
 *récupération de la météo,température et la vitesse du vent dans les champs input hidden 
+
+## fichier route.js
+*modification du fichier route.js pour insérer les données dans la base de données
