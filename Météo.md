@@ -7,5 +7,7 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 
 ## Api open weathermap
 *récupération de la clé
+
 *création de la requête fetch et récupération de la longitude et latitude dans l'URL 
+
 *récupération de la météo,température et la vitesse du vent dans les champs input hidden 
