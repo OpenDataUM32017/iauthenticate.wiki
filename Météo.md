@@ -26,6 +26,7 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 https://openweathermap.org/weather-conditions
 
 
-## Récupération de l'historique d'humeur
+##  Récupération de l'historique d'humeur
+
 récupération de l'historique d'humeur et la météo à partir de la base de données afin de représenter ces données sous forme d'un graphe en analysant si la météo a un effet sur l'humeur d'une personne X ou pas. 
 
