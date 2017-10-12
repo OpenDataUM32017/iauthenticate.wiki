@@ -1,5 +1,5 @@
 # Qu'est-ce qu'elle fait?
-La fonctionnalité tweet permet d'afficher les tweets de l'utilisateur qui se connecte via la page /humeur, puis de choisir d'afficher les tweets de l'utilisateur de son choix.
+La fonctionnalité tweet permet d'afficher les tweets de l'utilisateur qui se connecte via la page `/humeur`, puis de choisir d'afficher les tweets de l'utilisateur de son choix.
 
 # Comment l'utiliser?
 Pour pouvoir utiliser cette fonctionnalité, il est nécessaire de mettre à jour le fichier auth.js en remplaçant la variable `'twitterAuth'` comme suit:
