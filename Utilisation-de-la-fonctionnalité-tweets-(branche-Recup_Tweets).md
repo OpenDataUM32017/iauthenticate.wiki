@@ -1,4 +1,4 @@
-# Qu'es-ce qu'elle fait?
+# Qu'est-ce qu'elle fait?
 La fonctionnalité tweet permet d'afficher les tweets de l'utilisateur qui se connecte via la page /humeur, puis de choisir d'afficher les tweets de l'utilisateur de son choix.
 
 # Comment l'utiliser?
