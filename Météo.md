@@ -42,3 +42,7 @@ https://openweathermap.org/weather-conditions
 
 récupération de l'historique d'humeur et la météo à partir de la base de données afin de représenter ces données sous forme d'un graphe en analysant si la météo a un effet sur l'humeur d'une personne X ou pas. 
 
+
+##représentation d'humeur
+nous avons récupéré l'historique d'humeur,la localisation et la date à partir de la base de données et on a représenté ces trois variables sous forme d'un graphe qui montre:
+une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y ou on met la météo + la localisation et une icone qui 
