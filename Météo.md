@@ -6,7 +6,15 @@ Au début, nous avons utilisé l'API de Weather Underground. Celle-ci fonctionna
 
 
 ## Api open weathermap
-*récupération de la clé
+### récupération de la clé Open weather map
+   1)pour récupérer une clé weather map il faut créer un compte sur le site:
+   https://home.openweathermap.org/users/sign_up
+   une fois le compte créé: aller à l'onglet=>API Keys et copier la clé fournie
+   2) aller dans le fichier Auth.js =>la partie openweatherAuth =>coller API Keys dans la ligne 'apiKey'
+
+PS:L'activation d'une clé API pour les comptes Free et Startup prend 10 minutes. Pour les autres comptes, cela prend de 10 à 60 minutes.
+Vous pouvez générer autant de clés API que nécessaire pour votre abonnement.
+  
 
 *création de la requête fetch et récupération de la longitude et latitude dans l'URL 
 
