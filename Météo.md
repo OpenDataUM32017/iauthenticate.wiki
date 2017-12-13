@@ -23,7 +23,8 @@ une fois le compte créé: aller à l'onglet=>API Keys et copier la clé fournie
 *création de la requête fetch et récupération de la longitude et latitude dans l'URL 
 
 *récupération de la météo,température et la vitesse du vent dans les champs input hidden 
-
+## installation du module openweather-apis
+ installer le module openweather dans le terminal de nodejs (node.js command prompt)  npm install openweather-apis
 ## fichier route.js
 *modification du fichier route.js pour insérer les données dans la base de données
 
