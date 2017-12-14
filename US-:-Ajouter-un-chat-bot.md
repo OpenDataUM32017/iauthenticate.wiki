@@ -1,4 +1,9 @@
-## API.AI
+## Le site api.ai (dialogflow.com) :
+
+![api.ai dialogflow](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.0-12/25434435_1514723568596972_1600446858_o.png?oh=4653b5c3923028d193cfb6bf78e3c0c7&oe=5A3551E0)
+
+
+## Le plugin API.AI :
 
     var request = app.textRequest('<Le message texte>', {
         sessionId: 'uniqueSessionId'  // ID de session est une chaîne arbitraire.
