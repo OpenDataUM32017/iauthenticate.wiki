@@ -10,12 +10,49 @@ L'app API.AI
         console.log(response);
     });
 
-Regardez la démonstration sur youtube avec une base de données vide ici :
-[![Regardez la démo sur youtube](https://i.ytimg.com/vi/Pkd766JBSAs/1.jpg)](https://youtu.be/Pkd766JBSAs)
+JSON en résultat de la request :
+
+    {
+      "id": "c4923f7b-5f92-46b6-a47a-f2e8274dd3a8",
+      "timestamp": "2017-12-14T19:59:13.327Z",
+      "lang": "fr",
+      "result": {
+        "source": "domains",
+        "resolvedQuery": "Tu es licencié.",
+        "action": "smalltalk.agent.fired",
+        "actionIncomplete": false,
+        "parameters": {},
+        "contexts": [],
+        "metadata": {},
+        "fulfillment": {
+          "speech": "Ok, super ! Ciao",
+          "messages": [
+            {
+              "type": 0,
+              "speech": "Ok, super ! Ciao"
+            }
+          ]
+        },
+        "score": 1
+      },
+      "status": {
+        "code": 200,
+        "errorType": "success",
+        "webhookTimedOut": false
+      },
+      "sessionId": "35174c3a-cccb-4b0e-879f-a6333065c21f"
+    }
+    
 
 
-Regardez la démo sur youtube avec une base de données déjà pleine ici :
-[![Regardez la démo sur youtube](https://i.ytimg.com/vi/Rrkzn8fK_Uw/3.jpg)](https://youtu.be/Rrkzn8fK_Uw)
+## Regardez la démonstration sur youtube avec une base de données vide ici :
+
+[![Regardez la démo sur youtube](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.0-12/25397801_1514711485264847_506719471_o.png?oh=9f53b0aba096b422fa7053096c6c3578&oe=5A358427)](https://youtu.be/Pkd766JBSAs)
+
+
+## Regardez la démo sur youtube avec une base de données déjà pleine ici :
+
+[![Regardez la démo sur youtube](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.0-12/25434182_1514711608598168_440255786_o.png?oh=2c2a5b9eb95ba06fa6129ac90b2bf73d&oe=5A357577)](https://youtu.be/Rrkzn8fK_Uw)
 
 
 
