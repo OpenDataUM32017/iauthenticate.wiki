@@ -46,4 +46,4 @@ récupération de l'historique d'humeur et la météo à partir de la base de do
 
 ##représentation d'humeur
 nous avons récupéré l'historique d'humeur,la localisation et la date à partir de la base de données et on a représenté ces trois variables sous forme d'un graphe qui montre:
-une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y ou on met la météo + la localisation et une icone qui 
+une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y qui représente la météo
