@@ -36,8 +36,7 @@ une fois le compte créé: aller à l'onglet=>API Keys et copier la clé fournie
 
 *ajout des icônes qui décrit le temps
 
-*ajout du fichier meteo.ejs
-
+##ajout du fichier meteo.ejs
 on a ajouté le fichier meteo pour faire les nuages de point 
 
 
@@ -54,4 +53,6 @@ récupération de l'historique d'humeur et la météo à partir de la base de do
 ##représentation d'humeur
 
 nous avons récupéré l'historique d'humeur,la localisation et la date à partir de la base de données et on a représenté ces trois variables sous forme d'un graphe qui montre:
-une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y qui représente la météo, et l'humeur représenté sous forme des point colorés sachant que chaque point représente une humeur spécifié
+une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y qui représente la météo, et l'humeur représenté sous forme des point colorés sachant que chaque point représente une humeur spécifié 
+
+*en générale on veut voir  si la meteo a un impact sur le changement de notre humeur.
