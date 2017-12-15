@@ -1,0 +1,3 @@
+Une API permettant de récupérer les données de la base mongo au format JSON a été mise en place. Elle est accessible via `/api` et permet de récupérer les humeurs des utilisateurs (`/api/humeurs`) ainsi que les tweets (`/api/tweets`).
+
+Afin de filtrer sur un utilisateur, il faut spécifier un second niveau correspondant soit à l'id (humeurs) ou le nom de l'utilisateur (tweets) soit: `/api/humeurs/:user` pour récupérer les humeurs d'un utilisateur donnée via son ID, ou `/api/tweets/:user` pour récupérer les tweets d'un utilisateur donnée via son nom d'utilisateur Twitter.
