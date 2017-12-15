@@ -12,9 +12,9 @@ En tant que développeur
 * * Et finalement à l'aide de la bibliothèque une info bull pour chaque localisation ainsi pour l'humeur dominante.
 
 ### Implémentation / Données
--Les données proviennent du json "humeur" crée à partir de Mongo
--Mise en place de la carte avec  la librairie leaflet.js
--Affichage d'un marker avec un popup représentant le type d'émotion (Utilisation de la methode client fetch)
+- Les données proviennent du json "humeur" crée à partir de Mongo
+- Mise en place de la carte avec  la librairie leaflet.js
+- Affichage d'un marker avec un popup représentant le type d'émotion (Utilisation de la methode client fetch)
 - Mise en place de la carte de chaleur avec leaflet heat
 
  
