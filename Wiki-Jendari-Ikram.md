@@ -17,6 +17,6 @@
 * la US : "En tant que data scientist, je veux récupérer l'ensemble des émotions émises et les informations liées en CSV" a été validé par Dounia
 
 
-
+* j'ai mergé la US : En tant qu'utilisateur je veux une interface plus lisible pour pouvoir lire les actualité en direct.
 * j'ai mergé la US : "Je veux récupérer l'ensemble des émotions émises en json" proposée par El hassan
 * j'ai mergé la US : "En tant que développeur, je veux récupérer l'ensemble des émotions émises en XML" proposée par Dounia
