@@ -36,7 +36,7 @@ une fois le compte créé: aller à l'onglet=>API Keys et copier la clé fournie
 
 *ajout des icônes qui décrit le temps
 
-## Aajout du fichier meteo.ejs
+## Ajout du fichier meteo.ejs
 
 on a ajouté le fichier meteo pour faire les nuages de point 
 
