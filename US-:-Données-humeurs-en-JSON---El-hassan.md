@@ -23,3 +23,9 @@ J'ai choisi aussi de parser ces données avec la méthode `JSON.stringify()` qui
 Par la suite je stocke le résultat dans fichier Json enregistré dans le serveur grâce au module `fs` et sa fonction `writeFile`.
 
         fs.writeFile(file, docsJSON)
+
+## Api Actualités XML
+
+Aussi pour la branch actualités en `XML` via le site le monde j'ai utilisé le plugin `libxmljs` pour pouvoir parser une résponse `XML` pour accéder plus facilment aux noeuds qui constitues le schéma `XML` puis constitué un tableau et facilté sa manipulation pour l'affichage dans le template `Javascript`.
+
+            libxmljs.parseXml()
