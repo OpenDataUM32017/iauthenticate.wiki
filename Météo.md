@@ -30,13 +30,14 @@ une fois le compte créé: aller à l'onglet=>API Keys et copier la clé fournie
 
 ## fichier humeur.js
 
-*modification du fichier humeur.js(ajout des parametres dans la bd)
+*modification du fichier humeur.js(ajout des paramétres dans la bd)
 
 *Ajout de l'onglet meteo  etc
 
 *ajout des icônes qui décrit le temps
 
-##ajout du fichier meteo.ejs
+## Aajout du fichier meteo.ejs
+
 on a ajouté le fichier meteo pour faire les nuages de point 
 
 
@@ -50,9 +51,9 @@ https://openweathermap.org/weather-conditions
 récupération de l'historique d'humeur et la météo à partir de la base de données afin de représenter ces données sous forme d'un graphe en analysant si la météo a un effet sur l'humeur d'une personne X ou pas. 
 
 
-##représentation d'humeur
+## Représentation d'humeur
 
 nous avons récupéré l'historique d'humeur,la localisation et la date à partir de la base de données et on a représenté ces trois variables sous forme d'un graphe qui montre:
 une personne X  qui avait déjà enregistré son humeur dans la base avec telle date et telle position, avec un axe X ou on mets les dates,et l'axe Y qui représente la météo, et l'humeur représenté sous forme des point colorés sachant que chaque point représente une humeur spécifié 
 
-*en générale on veut voir  si la meteo a un impact sur le changement de notre humeur.
+*en générale on veut voir  si la météo a un impact sur le changement de notre humeur.
