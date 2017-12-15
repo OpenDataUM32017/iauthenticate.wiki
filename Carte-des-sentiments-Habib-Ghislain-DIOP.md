@@ -17,4 +17,4 @@ En tant que développeur
 - Affichage d'un marker avec un popup représentant le type d'émotion (Utilisation de la methode client fetch)
 - Mise en place de la carte de chaleur avec leaflet heat
 
-N.B.= le json utilisé n'ayant que ma position, il affiche qu'un marker
+N.B.= le json utilisé n'ayant que ma position, il affiche qu'un marker, et permet pas de visualiser l'impact des couleurs nécessitant plusieurs markers
