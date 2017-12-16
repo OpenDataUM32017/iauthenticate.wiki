@@ -1,23 +1,41 @@
 # US : Ajouter un chat bot 
 ### El hassan ; Dounia ; Ikram
 
-## Le site api.ai (dialogflow.com) :
-Nous avons utilisé l'appi API.AI de la plate-forme de traitement du langage naturel en chaîne de caractère.
+## La plate-forme api.ai ([dialogflow.com](https://api.ai)) :
+Nous avons utilisé l'appi `API.AI` de la plate-forme de traitement du langage naturel en chaîne de caractère.
 
+### Obtenir une réponse :
+
+De nombreuses plateformes et services vous permettent d’intégrer une application avec un système AI utilisant le langage naturel, y compris `IBM Watson`,  `Microsoft LUIS`. Nous, pour créer une interface de conversation rapide, nous avons choisi `API.AI`, car il fournit un compte de développeur gratuit et nous permet de configurer rapidement un système de discussion rapide à l’aide de son interface Web et de la bibliothèque `Node.js`.
+
+### Conofiguration `API.AI` :
+
+Une fois que vous avez créé un compte sur le site [dialogflow.com](https://api.ai) et créez un “agent”, reportez-vous au guide “Getting Started” (Mise en route).
+
+Ensuite, aller sur le préréglage « small Talk » dans le menu de gauche, puis, ensuite, basculez la commande pour activer le service.
 
 ![api.ai dialogflow](https://scontent-cdg2-1.xx.fbcdn.net/v/t35.0-12/25434435_1514723568596972_1600446858_o.png?oh=4653b5c3923028d193cfb6bf78e3c0c7&oe=5A3551E0)
 
+Personnalisez votre agent « small-talk » comme vous le souhaitez en utilisant l’interface web fourni par la plate-form API.AI.
 
 ## Une conversation artificielle :
 
-Nous utilisant une interface graphique d'envoi de formulaire pour récupèrer le message de l'utilisateur et après l’envoi du message vers API.AI, cette dernière analyse et envoie un texte de réponse.
-Pour ce faire nous avons intégré le plugin apiai avec notre application Node.js ce qui nous permettera de construire un chatbot AI pour avoir une conversation artificielle.
+Nous utilisant une interface graphique d'envoi de formulaire pour récupèrer le message de l'utilisateur et après l’envoi du message vers `API.AI`, cette dernière analyse et envoie un texte de réponse.
+Pour ce faire nous avons intégré le plugin `apiai` avec notre application `Node.js` ce qui nous permettera de construire un chatbot AI pour avoir une conversation artificielle.
 
-## Le plugin API.AI :
+## Le plugin `API.AI` :
 
-En établissant une connexion via le plugin de l'appi Api.AI et gâce à une clé 'Client access token' entre le client et le serveur, nos messages de conversation seront passés d’un côté à l’autre entre le navigateur et notre serveur, dès que les données textuelles seront envoyés par l’application Web grâce à son formulaire (le message texte) où le plugin envoie une requête et  l'IA de l'API.ai renvoie le texte de réponse.
+En établissant une connexion via le plugin de l'appi `Api.AI` et gâce à une clé 'Client access token' entre le client et le serveur, nos messages de conversation seront passés d’un côté à l’autre entre le navigateur et notre serveur, dès que les données textuelles seront envoyés par l’application Web grâce à son formulaire (le message texte) où le plugin envoie une requête et l'IA de l' `API.ai` renvoie le texte de réponse.
 
-Envoyez le message à API.ai, la plate-forme de traitement du langage naturel, sous la forme d'une chaîne de texte :
+Accédez à la page `“General Settings”` (Paramètres généraux) en cliquant sur l’icône à côté du nom de votre agent dans le menu, et obtenez votre clé API. Vous aurez besoin de l'identifiant `“client access token”` (jeton d’accès client) pour utiliser l'api dans notre application Node.js. (pour un compte déjà configuré vous pouvez me contacter pour vous fournir une clé : `client access token`)
+
+Vous devez renseigner lidentifiant `client access token` dans le fichier `auth.js` :
+
+    'APIAI_TOKEN' : "",
+
+## Fonctionnement (envoi/réponse) :
+
+Envoyez le message à `API.ai`, la plate-forme de traitement du langage naturel, sous la forme d'une chaîne de texte :
 
     var request = app.textRequest('<Le message texte>', {
         sessionId: 'uniqueSessionId'  // ID de session est une chaîne arbitraire.
