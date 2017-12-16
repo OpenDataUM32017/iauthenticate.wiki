@@ -11,4 +11,4 @@ Pour pouvoir utiliser cette fonctionnalité, il est nécessaire de mettre à jou
         'callbackURL'       : 'http://localhost:8080/auth/twitter/callback'
     }`
 
-Il est également nécessaire d'installer le package `'twitter'` via la commande `'npm install twitter'`.
+Il est nécessaire d'installer le package `'twitter'` via la commande `'npm install twitter'`. Ce package assure la communication avec l'API de twitter pour récupérer les tweets de façon programmatique (utilisateur, date, durée, etc..).
